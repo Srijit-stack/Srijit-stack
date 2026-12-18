@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="156" viewBox="0 0 900 156" role="img" aria-labelledby="lg-title lg-desc">
+  <title id="lg-title">Public Repository Languages — Srijit-stack</title>
+  <desc id="lg-desc">Verified byte-share breakdown across Srijit-stack's public GitHub repositories: JavaScript 66.2%, TypeScript 28.7%, Python 3.0%, CSS 1.3%, and HTML 0.7%.</desc>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+  </style>
+
+  <rect x="0.5" y="0.5" width="899" height="155" fill="#000000" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="0" y="0" width="96" height="2" fill="#6D28D9"/>
+
+  <g transform="translate(28, 32)">
+    <text x="0" y="0" class="sans" font-size="14" font-weight="800" fill="#FFFFFF" letter-spacing="1.6">LANGUAGE DISTRIBUTION</text>
+    <text x="844" y="0" text-anchor="end" class="mono" font-size="9.5" fill="#FFFFFF" fill-opacity="0.48" letter-spacing="1.4">VERIFIED FROM GITHUB API · 529.6 KB</text>
+  </g>
+
+  <!-- Minimal segmented monochrome bar (total width 844) -->
+  <!-- JS 66.2% = 559px, TS 28.7% = 242px, PY 3.0% = 25px, CSS 1.3% = 11px, HTML 0.7% = 7px -->
+  <g transform="translate(28, 52)">
+    <rect x="0" y="0" width="557" height="14" fill="#6D28D9"/>
+    <rect x="559" y="0" width="240" height="14" fill="#FFFFFF"/>
+    <rect x="801" y="0" width="23" height="14" fill="#6D28D9" fill-opacity="0.58"/>
+    <rect x="826" y="0" width="10" height="14" fill="#FFFFFF" fill-opacity="0.5"/>
+    <rect x="838" y="0" width="6" height="14" fill="#FFFFFF" fill-opacity="0.25"/>
+  </g>
+
+  <!-- Legend grid -->
+  <g transform="translate(28, 98)" class="mono" font-size="11">
+    <g transform="translate(0, 0)">
+      <rect x="0" y="-9" width="10" height="10" fill="#6D28D9"/>
+      <text x="18" y="0" fill="#FFFFFF" font-weight="700">JavaScript</text>
+      <text x="18" y="18" fill="#FFFFFF" fill-opacity="0.55" font-size="10">66.2%  ·  350.8 KB</text>
+    </g>
+    <g transform="translate(184, 0)">
+      <rect x="0" y="-9" width="10" height="10" fill="#FFFFFF"/>
+      <text x="18" y="0" fill="#FFFFFF" font-weight="700">TypeScript</text>
+      <text x="18" y="18" fill="#FFFFFF" fill-opacity="0.55" font-size="10">28.7%  ·  151.9 KB</text>
+    </g>
+    <g transform="translate(368, 0)">
+      <rect x="0" y="-9" width="10" height="10" fill="#6D28D9" fill-opacity="0.58"/>
+      <text x="18" y="0" fill="#FFFFFF" font-weight="700">Python</text>
+      <text x="18" y="18" fill="#FFFFFF" fill-opacity="0.55" font-size="10">3.0%  ·  16.1 KB</text>
+    </g>
+    <g transform="translate(552, 0)">
+      <rect x="0" y="-9" width="10" height="10" fill="#FFFFFF" fill-opacity="0.5"/>
+      <text x="18" y="0" fill="#FFFFFF" font-weight="700">CSS</text>
+      <text x="18" y="18" fill="#FFFFFF" fill-opacity="0.55" font-size="10">1.3%  ·  7.1 KB</text>
+    </g>
+    <g transform="translate(716, 0)">
+      <rect x="0" y="-9" width="10" height="10" fill="#FFFFFF" fill-opacity="0.25"/>
+      <text x="18" y="0" fill="#FFFFFF" font-weight="700">HTML</text>
+      <text x="18" y="18" fill="#FFFFFF" fill-opacity="0.55" font-size="10">0.7%  ·  3.6 KB</text>
+    </g>
+  </g>
+</svg>

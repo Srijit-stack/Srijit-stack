@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" role="presentation">
+  <style>
+    .glide { animation: gl 6s ease-in-out infinite; }
+    @keyframes gl {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(780px); }
+    }
+    @media (prefers-reduced-motion: reduce) { .glide { animation: none !important; } }
+  </style>
+  <line x1="0" y1="12" x2="900" y2="12" stroke="#6D28D9" stroke-opacity="0.35" stroke-width="1"/>
+  <rect class="glide" x="0" y="10.5" width="120" height="3" fill="#6D28D9"/>
+</svg>

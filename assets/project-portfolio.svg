@@ -1,90 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="p3-title p3-desc">
-  <title id="p3-title">portfolio-srijit — Personal Developer Portfolio</title>
-  <desc id="p3-desc">Project card for Srijit Babu's interactive portfolio website built with TypeScript, Next.js, React, Tailwind CSS, and Framer Motion, deployed live on Vercel.</desc>
-  <defs>
-    <linearGradient id="pfBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0E121B"/>
-      <stop offset="100%" stop-color="#090C12"/>
-    </linearGradient>
-    <radialGradient id="pfGlow" cx="85%" cy="50%" r="45%">
-      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="pfBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00D4FF"/>
-      <stop offset="100%" stop-color="#FF6B00"/>
-    </linearGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="162" viewBox="0 0 900 162" role="img" aria-labelledby="pf3-t pf3-d">
+  <title id="pf3-t">03 — portfolio-srijit</title>
+  <desc id="pf3-d">Personal developer portfolio website built with TypeScript, Next.js, React, Tailwind CSS, and Framer Motion, deployed live on Vercel.</desc>
   <style>
-    .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
-    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
-    .cursorMove { animation: cMove 3.6s ease-in-out infinite; }
-    @keyframes cMove {
-      0%, 100% { transform: translate(0px, 0px); }
-      50% { transform: translate(22px, -10px); }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .cursorMove { animation: none !important; }
-    }
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, monospace; }
+    .slide { animation: sX 4.2s ease-in-out infinite; }
+    @keyframes sX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(12px); } }
+    @media (prefers-reduced-motion: reduce) { .slide { animation: none !important; } }
   </style>
 
-  <rect x="0.75" y="0.75" width="878.5" height="174.5" rx="18" fill="url(#pfBg)" stroke="#00D4FF" stroke-opacity="0.52" stroke-width="1.4"/>
-  <rect x="0.75" y="0.75" width="878.5" height="174.5" rx="18" fill="url(#pfGlow)"/>
-  <rect x="0" y="24" width="5" height="128" rx="2.5" fill="url(#pfBar)"/>
+  <rect x="0.5" y="0.5" width="899" height="161" fill="#000000" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+  <rect x="0" y="0" width="4" height="162" fill="#6D28D9"/>
 
-  <!-- Left Content -->
-  <g transform="translate(30, 28)">
-    <rect x="0" y="0" width="124" height="22" rx="11" fill="#00D4FF" fill-opacity="0.15" stroke="#00D4FF" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="62" y="15" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#00D4FF" letter-spacing="0.8">WEB PORTFOLIO</text>
+  <!-- Left Index Column -->
+  <line x1="92" y1="0" x2="92" y2="162" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <text x="46" y="88" text-anchor="middle" class="sans" font-size="30" font-weight="900" fill="#6D28D9">03</text>
+  <text x="46" y="108" text-anchor="middle" class="mono" font-size="8.5" fill="#FFFFFF" fill-opacity="0.45" letter-spacing="1.2">WEB</text>
 
-    <rect x="134" y="0" width="114" height="22" rx="11" fill="#A8FF00" fill-opacity="0.15" stroke="#A8FF00" stroke-opacity="0.55" stroke-width="1"/>
-    <text x="191" y="15" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#A8FF00" letter-spacing="0.6">● LIVE ON VERCEL</text>
-
-    <text x="0" y="60" class="sans" font-size="28" font-weight="900" fill="#FFFFFF" letter-spacing="0.5">portfolio-srijit</text>
-
-    <text x="0" y="86" class="sans" font-size="13.5" fill="#CBD5E1">Personal digital studio featuring a modern dark UI, custom cursor, smooth</text>
-    <text x="0" y="105" class="sans" font-size="13.5" fill="#CBD5E1">animations, interactive project showcase, and contact integration.</text>
-
-    <!-- Verified Tech Chips from package.json -->
-    <g transform="translate(0, 120)" class="mono" font-size="10.5" font-weight="700">
-      <rect x="0" y="0" width="90" height="24" rx="6" fill="#171E2E" stroke="#334155"/>
-      <text x="45" y="16" text-anchor="middle" fill="#38BDF8">TypeScript</text>
-
-      <rect x="98" y="0" width="76" height="24" rx="6" fill="#171E2E" stroke="#334155"/>
-      <text x="136" y="16" text-anchor="middle" fill="#FFFFFF">Next.js</text>
-
-      <rect x="182" y="0" width="62" height="24" rx="6" fill="#171E2E" stroke="#334155"/>
-      <text x="213" y="16" text-anchor="middle" fill="#00D4FF">React</text>
-
-      <rect x="252" y="0" width="104" height="24" rx="6" fill="#171E2E" stroke="#334155"/>
-      <text x="304" y="16" text-anchor="middle" fill="#A8FF00">Tailwind CSS</text>
-
-      <rect x="364" y="0" width="114" height="24" rx="6" fill="#171E2E" stroke="#334155"/>
-      <text x="421" y="16" text-anchor="middle" fill="#FF8A1E">Framer Motion</text>
-    </g>
+  <!-- Center Editorial Copy -->
+  <g transform="translate(120, 42)">
+    <text x="0" y="0" class="mono" font-size="10" font-weight="700" fill="#6D28D9" letter-spacing="1.8">PERSONAL PORTFOLIO · LIVE ON VERCEL</text>
+    <text x="0" y="34" class="sans" font-size="28" font-weight="900" fill="#FFFFFF" letter-spacing="-0.4">portfolio-srijit</text>
+    <text x="0" y="60" class="sans" font-size="13" fill="#FFFFFF" fill-opacity="0.72">Dark editorial personal portfolio featuring custom cursor, smooth</text>
+    <text x="0" y="78" class="sans" font-size="13" fill="#FFFFFF" fill-opacity="0.72">motion, responsive project showcase, and contact integration.</text>
+    <text x="0" y="102" class="mono" font-size="10.5" fill="#FFFFFF" fill-opacity="0.55" letter-spacing="0.6">TypeScript  ·  Next.js  ·  React  ·  Tailwind CSS  ·  Framer Motion</text>
   </g>
 
-  <!-- Right Bespoke Browser Frame + Animated Cursor Illustration -->
-  <g transform="translate(650, 26)">
-    <rect x="0" y="0" width="198" height="124" rx="14" fill="#0A0E16" stroke="#243247" stroke-width="1"/>
-    <!-- Window dots -->
-    <circle cx="16" cy="16" r="3.5" fill="#FF6B00"/>
-    <circle cx="28" cy="16" r="3.5" fill="#FDE047"/>
-    <circle cx="40" cy="16" r="3.5" fill="#A8FF00"/>
-    <line x1="0" y1="28" x2="198" y2="28" stroke="#1E293B" stroke-width="1"/>
+  <!-- Right Minimal Editorial Frame Diagram -->
+  <line x1="684" y1="0" x2="684" y2="162" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="1"/>
+  <g transform="translate(714, 48)">
+    <text x="0" y="-8" class="mono" font-size="9" fill="#FFFFFF" fill-opacity="0.45" letter-spacing="1.4">LIVE BUILD</text>
+    <rect x="0" y="4" width="154" height="48" fill="none" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="1"/>
+    <line x1="0" y1="16" x2="154" y2="16" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1"/>
+    <circle cx="8" cy="10" r="2" fill="#6D28D9"/>
+    <circle cx="16" cy="10" r="2" fill="#FFFFFF" fill-opacity="0.45"/>
+    <rect x="10" y="25" width="54" height="5" fill="#FFFFFF"/>
+    <rect class="slide" x="10" y="36" width="84" height="4" fill="#6D28D9"/>
 
-    <!-- Mini wireframe layout -->
-    <rect x="16" y="39" width="84" height="10" rx="3" fill="#00D4FF" fill-opacity="0.7"/>
-    <rect x="16" y="55" width="128" height="6" rx="3" fill="#334155"/>
-    <rect x="16" y="67" width="60" height="22" rx="5" fill="#FF6B00" fill-opacity="0.22" stroke="#FF6B00" stroke-opacity="0.6"/>
-    <rect x="84" y="67" width="60" height="22" rx="5" fill="#A8FF00" fill-opacity="0.16" stroke="#A8FF00" stroke-opacity="0.5"/>
-
-    <!-- Animated cursor pointer -->
-    <g class="cursorMove" transform="translate(122, 68)">
-      <polygon points="0,0 0,18 5,14 9,21 12,19 8,12 14,12" fill="#FFFFFF" stroke="#090C12" stroke-width="1"/>
-    </g>
-
-    <text x="14" y="108" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF">OPEN REPO</text>
-    <text x="184" y="108" text-anchor="end" class="mono" font-size="12" font-weight="800" fill="#00D4FF">→</text>
+    <text x="0" y="80" class="mono" font-size="10" font-weight="700" fill="#FFFFFF" letter-spacing="1.4">OPEN REPO</text>
+    <text x="154" y="80" text-anchor="end" class="mono" font-size="12" fill="#6D28D9">→</text>
   </g>
 </svg>
