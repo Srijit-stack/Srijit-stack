@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="108" viewBox="0 0 880 108" role="img" aria-label="Animated geometric playground transition divider">
+  <defs>
+    <linearGradient id="trackGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0"/>
+      <stop offset="22%" stop-color="#FF6B00"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="78%" stop-color="#A8FF00"/>
+      <stop offset="100%" stop-color="#A8FF00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pillBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#111622"/>
+      <stop offset="100%" stop-color="#0D111A"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .drift1 { animation: drift 4.6s ease-in-out infinite; }
+    .drift2 { animation: drift 3.8s ease-in-out -1.3s infinite; }
+    .drift3 { animation: drift 5.1s ease-in-out -0.7s infinite; }
+    .rot { animation: rot 14s linear infinite; transform-box: fill-box; transform-origin: center; }
+    .glowPulse { animation: gPulse 2.4s ease-in-out infinite; }
+    .scrollCue { animation: cue 1.8s ease-in-out infinite; }
+    .marquee { animation: flow 8s linear infinite; }
+    @keyframes drift {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes rot {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes gPulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @keyframes cue {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(4px); }
+    }
+    @keyframes flow {
+      0% { stroke-dashoffset: 240; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .drift1, .drift2, .drift3, .rot, .glowPulse, .scrollCue, .marquee { animation: none !important; }
+    }
+  </style>
+
+  <!-- Flowing energy wave behind elements -->
+  <path class="marquee" d="M 16 54 Q 140 16, 260 54 T 500 54 T 740 54 T 864 54" fill="none" stroke="url(#trackGrad)" stroke-width="2" stroke-dasharray="10 8" stroke-opacity="0.75"/>
+  <path d="M 36 62 Q 160 92, 290 60 T 550 58 T 844 52" fill="none" stroke="#64748B" stroke-opacity="0.28" stroke-width="1.2"/>
+
+  <!-- Left geometric cluster -->
+  <g class="drift1" transform="translate(88, 52)">
+    <polygon points="0,-16 14,10 -14,10" fill="#FF6B00" fill-opacity="0.22" stroke="#FF6B00" stroke-width="2"/>
+  </g>
+  <g class="drift2" transform="translate(154, 48)">
+    <rect x="-10" y="-10" width="20" height="20" rx="5" fill="#00D4FF" fill-opacity="0.18" stroke="#00D4FF" stroke-width="2" class="rot"/>
+  </g>
+  <g class="drift3" transform="translate(220, 56)">
+    <circle cx="0" cy="0" r="8" fill="#A8FF00" fill-opacity="0.25" stroke="#A8FF00" stroke-width="2"/>
+  </g>
+  <g class="glowPulse" transform="translate(284, 52)">
+    <rect x="-16" y="-4" width="32" height="8" rx="4" fill="#FF6B00"/>
+  </g>
+
+  <!-- Center scroll transition pill -->
+  <g transform="translate(344, 34)">
+    <rect x="0" y="0" width="192" height="40" rx="20" fill="url(#pillBg)" stroke="url(#trackGrad)" stroke-width="1.5"/>
+    <circle class="glowPulse" cx="22" cy="20" r="4" fill="#A8FF00"/>
+    <text x="36" y="24" class="mono" font-size="11.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.6">SCROLL TO EXPLORE</text>
+    <g class="scrollCue" transform="translate(172, 20)">
+      <path d="M -4 -2 L 0 3 L 4 -2" fill="none" stroke="#00D4FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- Right geometric cluster -->
+  <g class="glowPulse" transform="translate(596, 52)">
+    <rect x="-16" y="-4" width="32" height="8" rx="4" fill="#00D4FF"/>
+  </g>
+  <g class="drift2" transform="translate(660, 54)">
+    <polygon points="0,-13 11,0 0,13 -11,0" fill="#A8FF00" fill-opacity="0.22" stroke="#A8FF00" stroke-width="2"/>
+  </g>
+  <g class="drift3" transform="translate(726, 48)">
+    <circle cx="0" cy="0" r="12" fill="none" stroke="#FF6B00" stroke-width="3"/>
+    <circle cx="0" cy="0" r="3" fill="#FFFFFF"/>
+  </g>
+  <g class="drift1" transform="translate(792, 54)" stroke="#00D4FF" stroke-width="2.4" stroke-linecap="round">
+    <line x1="-8" y1="0" x2="8" y2="0"/>
+    <line x1="0" y1="-8" x2="0" y2="8"/>
+  </g>
+</svg>

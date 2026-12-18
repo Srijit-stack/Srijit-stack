@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="236" viewBox="0 0 880 236" role="img" aria-labelledby="foot-title foot-desc">
+  <title id="foot-title">Thanks for stopping by! — Srijit Babu</title>
+  <desc id="foot-desc">Animated futuristic footer banner reading Thanks For Stopping By, Keep Creating, Keep Exploring, Keep Building.</desc>
+  <defs>
+    <linearGradient id="ftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="50%" stop-color="#0E131E"/>
+      <stop offset="100%" stop-color="#090B10"/>
+    </linearGradient>
+    <radialGradient id="ftGlow1" cx="25%" cy="90%" r="48%">
+      <stop offset="0%" stop-color="#FF6B00" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#FF6B00" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ftGlow2" cx="75%" cy="90%" r="48%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ftGlow3" cx="50%" cy="10%" r="40%">
+      <stop offset="0%" stop-color="#A8FF00" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#A8FF00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ftText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF8A1E"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A8FF00"/>
+    </linearGradient>
+    <linearGradient id="ftBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF6B00"/>
+      <stop offset="50%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#A8FF00"/>
+    </linearGradient>
+    <clipPath id="ftClip">
+      <rect x="0" y="0" width="880" height="236" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    .waveA { animation: wShift 7s ease-in-out infinite; }
+    .waveB { animation: wShift 9s ease-in-out -2s infinite; }
+    .ftFloat1 { animation: fUp 4.4s ease-in-out infinite; }
+    .ftFloat2 { animation: fUp 3.6s ease-in-out -1.2s infinite; }
+    .ftPulse { animation: fp 2.4s ease-in-out infinite; }
+    @keyframes wShift {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-24px); }
+    }
+    @keyframes fUp {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    @keyframes fp {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .waveA, .waveB, .ftFloat1, .ftFloat2, .ftPulse { animation: none !important; }
+    }
+  </style>
+
+  <g clip-path="url(#ftClip)">
+    <rect x="0" y="0" width="880" height="236" fill="url(#ftBg)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#ftGlow1)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#ftGlow2)"/>
+    <rect x="0" y="0" width="880" height="236" fill="url(#ftGlow3)"/>
+
+    <!-- Animated Neon Horizon Waves -->
+    <path class="waveA" d="M -30 198 Q 110 156, 250 194 T 530 190 T 810 194 T 940 176 L 940 246 L -30 246 Z" fill="#00D4FF" fill-opacity="0.12" stroke="#00D4FF" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path class="waveB" d="M -20 208 Q 140 174, 300 206 T 600 200 T 940 204 L 940 246 L -20 246 Z" fill="#FF6B00" fill-opacity="0.12" stroke="#FF6B00" stroke-opacity="0.45" stroke-width="1.5"/>
+    <path d="M 0 218 Q 220 194, 440 218 T 880 212" fill="none" stroke="#A8FF00" stroke-opacity="0.65" stroke-width="1.8"/>
+
+    <!-- Floating Geometric Accents -->
+    <g class="ftFloat1" transform="translate(86, 78)">
+      <polygon points="0,-13 11,9 -11,9" fill="none" stroke="#FF6B00" stroke-width="2"/>
+    </g>
+    <g class="ftFloat2" transform="translate(136, 128)">
+      <circle cx="0" cy="0" r="6" fill="none" stroke="#00D4FF" stroke-width="2"/>
+    </g>
+    <g class="ftFloat2" transform="translate(792, 74)">
+      <polygon points="0,-12 10,0 0,12 -10,0" fill="#A8FF00" fill-opacity="0.22" stroke="#A8FF00" stroke-width="2"/>
+    </g>
+    <g class="ftFloat1" transform="translate(744, 130)" stroke="#00D4FF" stroke-width="2" stroke-linecap="round">
+      <line x1="-6" y1="0" x2="6" y2="0"/>
+      <line x1="0" y1="-6" x2="0" y2="6"/>
+    </g>
+
+    <!-- Center Closing Typography -->
+    <g transform="translate(440, 88)" text-anchor="middle">
+      <text x="0" y="-26" class="mono" font-size="11" font-weight="700" fill="#00D4FF" letter-spacing="2.6">END OF STREAM // SEE YOU AROUND</text>
+      <text x="0" y="16" class="sans" font-size="40" font-weight="900" letter-spacing="1" fill="url(#ftText)">THANKS FOR STOPPING BY!</text>
+      <text x="0" y="48" class="sans" font-size="15.5" font-weight="600" fill="#D5DFEC" letter-spacing="0.4">Keep Creating.  Keep Exploring.  Keep Building.</text>
+    </g>
+
+    <!-- Footer Pill -->
+    <g transform="translate(292, 160)">
+      <rect x="0" y="0" width="296" height="32" rx="16" fill="#0F1420" stroke="url(#ftBorder)" stroke-opacity="0.7" stroke-width="1.2"/>
+      <circle class="ftPulse" cx="20" cy="16" r="4" fill="#A8FF00"/>
+      <text x="156" y="20" text-anchor="middle" class="mono" font-size="10.5" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">SRIJIT-STACK · VISIT PORTFOLIO ↗</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="878.5" height="234.5" rx="22" fill="none" stroke="url(#ftBorder)" stroke-opacity="0.45" stroke-width="1.5"/>
+  </g>
+</svg>
