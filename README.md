@@ -1,197 +1,166 @@
 <div align="center">
 
-<!-- HERO -->
-<a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Hey, I'm Srijit Babu — Creative Developer. Minimalist black, white, and dark purple editorial banner." />
-</a>
+<!-- ======================== A. INTRODUCTION ======================== -->
 
-<br />
+# Hi 👋! I'm Srijit Babu
 
-<!-- Minimal CTA links -->
-<a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/PORTFOLIO-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Visit Srijit Babu's Portfolio" />
+**AI &amp; ML Student &nbsp;•&nbsp; Developer &nbsp;•&nbsp; Technology Enthusiast**
+
+*Integrated M.Sc. Artificial Intelligence and Machine Learning — Coimbatore Institute of Technology (CIT)*
+
+<p>
+  <a href="https://www.linkedin.com/in/srijit-babu/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/LinkedIn-1e1033?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="LinkedIn profile of Srijit Babu" />
+  </a>
+  <a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/Portfolio-4c1d95?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Portfolio website of Srijit Babu" />
+  </a>
+  <a href="https://github.com/Srijit-stack" target="_blank" rel="noopener noreferrer">
+    <img src="https://img.shields.io/badge/GitHub-1e1033?style=for-the-badge&logo=github&logoColor=a78bfa" alt="GitHub profile of Srijit-stack" />
+  </a>
+</p>
+
+</div>
+
+---
+
+### About Me
+
+I'm an **Integrated M.Sc. AI &amp; ML** student at **Coimbatore Institute of Technology (CIT)** passionate about building practical, intelligent software and exploring emerging technologies from research ideas to real-world applications.
+
+**Core Interests:**
+- **Artificial Intelligence &amp; Machine Learning** — supervised learning, explainable AI, and model evaluation
+- **Generative AI &amp; LLMs** — building AI-assisted workflows and intelligent user experiences
+- **Data Analytics** — transforming raw datasets into clear, actionable insights
+- **Full-Stack Development** — responsive web apps, modern interfaces, and backend systems
+- **Computer Vision** — visual recognition, detection, and image-driven automation
+- **IoT** — connecting embedded hardware with smart software
+
+---
+
+### 📊 GitHub Statistics
+
+<div align="center">
+
+<a href="https://github.com/Srijit-stack">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Srijit-stack&show_icons=true&hide_border=false&bg_color=0d0a1a&title_color=a78bfa&icon_color=60a5fa&text_color=e5e7eb&border_color=4c1d95&border_radius=8" alt="Srijit-stack GitHub Stats showing total stars, commits, pull requests, issues, and contributions" />
 </a>
 &nbsp;
-<a href="https://github.com/Srijit-stack?tab=repositories" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/REPOSITORIES-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View GitHub Repositories" />
-</a>
-&nbsp;
-<a href="mailto:srijitsrijit14@gmail.com">
-  <img src="https://img.shields.io/badge/CONTACT-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email Srijit Babu" />
+<a href="https://github.com/Srijit-stack">
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Srijit-stack&layout=compact&hide_border=false&bg_color=0d0a1a&title_color=a78bfa&text_color=e5e7eb&border_color=4c1d95&border_radius=8" alt="Srijit-stack Most Used Languages on GitHub" />
 </a>
 
-<br /><br />
+</div>
 
-<!-- 01. ABOUT ME -->
-<img src="./assets/about-editorial.svg" width="100%" alt="01 About Srijit Babu — M.Sc. Integrated AI and ML student at Coimbatore Institute of Technology. Software and technology, continuous learning, creative experimentation, building projects, and growth mindset." />
+---
 
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+### 🛠️ Tech Stack
 
-<!-- 02. TECH STACK -->
-<img src="./assets/section-stack.svg" width="100%" alt="02 Tech Stack — Verified Technologies" />
+<div align="center">
 
-<br />
+<!-- Horizontal Icon Row -->
+<p>
+  <img src="https://skillicons.dev/icons?i=py,java,js,tensorflow,sklearn,opencv,pytorch,react,django,html,css&theme=dark" alt="Python, Java, JavaScript, TensorFlow, Scikit-learn, OpenCV, PyTorch, React, Django, HTML5, and CSS3 icons" />
+</p>
 
-<table width="100%">
+<!-- Categorized Tech Badges -->
+<table>
   <tr>
-    <td align="left" width="22%">
-      <img src="https://img.shields.io/badge/LANGUAGES-6D28D9?style=flat-square" alt="Languages" />
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=FFFFFF" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-000000?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/C-000000?style=flat-square&logo=c&logoColor=FFFFFF" alt="C" />
-      <img src="https://img.shields.io/badge/HTML5-000000?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-000000?style=flat-square&logo=css&logoColor=FFFFFF" alt="CSS3" />
+    <th align="left">Category</th>
+    <th align="left">Technologies</th>
+  </tr>
+  <tr>
+    <td><strong>Programming</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-1e1033?style=flat-square&logo=python&logoColor=60a5fa" alt="Python" />
+      <img src="https://img.shields.io/badge/Java-1e1033?style=flat-square&logo=openjdk&logoColor=a78bfa" alt="Java" />
+      <img src="https://img.shields.io/badge/JavaScript-1e1033?style=flat-square&logo=javascript&logoColor=a78bfa" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/SQL-1e1033?style=flat-square&logo=postgresql&logoColor=60a5fa" alt="SQL" />
     </td>
   </tr>
   <tr>
-    <td align="left">
-      <img src="https://img.shields.io/badge/FRONTEND-6D28D9?style=flat-square" alt="Frontend" />
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=FFFFFF" alt="React" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-000000?style=flat-square&logo=tailwindcss&logoColor=FFFFFF" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/Framer_Motion-000000?style=flat-square&logo=framer&logoColor=FFFFFF" alt="Framer Motion" />
-    </td>
-  </tr>
-  <tr>
-    <td align="left">
-      <img src="https://img.shields.io/badge/BACKEND_%26_AI%2FML-6D28D9?style=flat-square" alt="Backend and AI/ML" />
-    </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/Django-000000?style=flat-square&logo=django&logoColor=FFFFFF" alt="Django" />
-      <img src="https://img.shields.io/badge/Scikit--learn-000000?style=flat-square&logo=scikitlearn&logoColor=FFFFFF" alt="Scikit-learn" />
-      <img src="https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=FFFFFF" alt="Pandas" />
-      <img src="https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=FFFFFF" alt="NumPy" />
-      <img src="https://img.shields.io/badge/Streamlit-000000?style=flat-square&logo=streamlit&logoColor=FFFFFF" alt="Streamlit" />
-      <img src="https://img.shields.io/badge/Plotly-000000?style=flat-square&logo=plotly&logoColor=FFFFFF" alt="Plotly" />
-      <img src="https://img.shields.io/badge/XGBoost-000000?style=flat-square" alt="XGBoost" />
-      <img src="https://img.shields.io/badge/SHAP-000000?style=flat-square" alt="SHAP" />
-      <img src="https://img.shields.io/badge/Fairlearn-000000?style=flat-square" alt="Fairlearn" />
+    <td><strong>AI / ML</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/TensorFlow-1e1033?style=flat-square&logo=tensorflow&logoColor=a78bfa" alt="TensorFlow" />
+      <img src="https://img.shields.io/badge/Scikit--learn-1e1033?style=flat-square&logo=scikitlearn&logoColor=60a5fa" alt="Scikit-learn" />
+      <img src="https://img.shields.io/badge/OpenCV-1e1033?style=flat-square&logo=opencv&logoColor=a78bfa" alt="OpenCV" />
+      <img src="https://img.shields.io/badge/PyTorch-1e1033?style=flat-square&logo=pytorch&logoColor=60a5fa" alt="PyTorch" />
+      <img src="https://img.shields.io/badge/Generative_AI-4c1d95?style=flat-square" alt="Generative AI" />
     </td>
   </tr>
   <tr>
-    <td align="left">
-      <img src="https://img.shields.io/badge/TOOLS_%26_PLATFORMS-6D28D9?style=flat-square" alt="Tools and Platforms" />
+    <td><strong>Web Development</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/React-1e1033?style=flat-square&logo=react&logoColor=60a5fa" alt="React" />
+      <img src="https://img.shields.io/badge/Django-1e1033?style=flat-square&logo=django&logoColor=a78bfa" alt="Django" />
+      <img src="https://img.shields.io/badge/HTML5-1e1033?style=flat-square&logo=html5&logoColor=a78bfa" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-1e1033?style=flat-square&logo=css&logoColor=60a5fa" alt="CSS3" />
     </td>
-    <td align="left">
-      <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-000000?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub" />
-      <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel" />
-      <img src="https://img.shields.io/badge/Chrome_MV3-000000?style=flat-square&logo=googlechrome&logoColor=FFFFFF" alt="Chrome MV3" />
-      <img src="https://img.shields.io/badge/Jupyter-000000?style=flat-square&logo=jupyter&logoColor=FFFFFF" alt="Jupyter" />
-      <img src="https://img.shields.io/badge/IndexedDB-000000?style=flat-square" alt="IndexedDB" />
+  </tr>
+  <tr>
+    <td><strong>Data Analytics</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Power_BI-4c1d95?style=flat-square" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Tableau-4c1d95?style=flat-square" alt="Tableau" />
+      <img src="https://img.shields.io/badge/Pandas-1e1033?style=flat-square&logo=pandas&logoColor=60a5fa" alt="Pandas" />
+      <img src="https://img.shields.io/badge/NumPy-1e1033?style=flat-square&logo=numpy&logoColor=60a5fa" alt="NumPy" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>IoT</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/ESP32-1e1033?style=flat-square&logo=espressif&logoColor=a78bfa" alt="ESP32" />
     </td>
   </tr>
 </table>
 
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+</div>
 
-<!-- 03. PROJECT SHOWCASE -->
-<img src="./assets/section-projects.svg" width="100%" alt="03 Selected Work" />
+---
 
-<br />
+### 📈 Contribution Graph
 
-<a href="https://github.com/Srijit-stack/FETCHLY" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/project-fetchly.svg" width="100%" alt="01 FETCHLY — Smart Chrome MV3 extension accelerating downloads via parallel HTTP Range requests, SAFA scheduling, and IndexedDB recovery." />
+<div align="center">
+
+<!-- Using github-profile-summary-cards (tokyonight dark violet/blue theme) because github-readme-activity-graph currently returns HTTP 402 -->
+<a href="https://github.com/Srijit-stack">
+  <img width="92%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Srijit-stack&theme=tokyonight" alt="Srijit-stack GitHub Contribution Activity Graph and Profile Summary" />
 </a>
 
-<br />
+<br /><br />
 
-<a href="https://github.com/Srijit-stack/CRAPP" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/project-crapp.svg" width="100%" alt="02 CRAPP — AI-powered Credit Risk Analysis and Prediction Platform with ML, SHAP explainability, Generative AI, fairness auditing, and what-if simulation." />
+<a href="https://github.com/Srijit-stack">
+  <img width="92%" src="https://ghchart.rshah.org/7c3aed/Srijit-stack" alt="Srijit-stack GitHub Contribution Calendar Heatmap in Violet" />
 </a>
 
-<br />
+</div>
 
-<a href="https://github.com/Srijit-stack/portfolio-srijit" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/project-portfolio.svg" width="100%" alt="03 portfolio-srijit — Dark editorial personal portfolio built with TypeScript, Next.js, React, Tailwind CSS, and Framer Motion." />
+---
+
+### 🔗 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/srijit-babu/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/LinkedIn-1e1033?style=for-the-badge&logo=linkedin&logoColor=60a5fa" alt="Connect with Srijit Babu on LinkedIn" />
 </a>
-
-<p align="right">
-  <a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LIVE_DEMO-6D28D9?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Open Live Portfolio Demo" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Srijit-stack/portfolio-srijit" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/SOURCE-000000?style=flat-square&logo=github&logoColor=FFFFFF" alt="View portfolio-srijit Source Code" />
-  </a>
-</p>
-
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
-
-<!-- 04. GITHUB STATISTICS -->
-<img src="./assets/section-stats.svg" width="100%" alt="04 GitHub Statistics" />
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/Srijit-stack">
-    <img height="176" src="https://github-readme-stats.vercel.app/api?username=Srijit-stack&show_icons=true&hide_border=false&border_color=6D28D9&bg_color=000000&title_color=FFFFFF&icon_color=6D28D9&text_color=FFFFFF&ring_color=6D28D9&border_radius=0" alt="Srijit-stack GitHub Stats" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Srijit-stack">
-    <img height="176" src="https://streak-stats.demolab.com?user=Srijit-stack&hide_border=true&background=000000&stroke=6D28D9&ring=6D28D9&fire=6D28D9&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&border_radius=0" alt="Srijit-stack GitHub Streak" />
-  </a>
-</p>
-
-<!-- Verified monochrome repository language share -->
-<img src="./assets/languages-breakdown.svg" width="100%" alt="Language distribution across Srijit-stack public repositories: JavaScript 66.2%, TypeScript 28.7%, Python 3.0%, CSS 1.3%, HTML 0.7%." />
-
-<br />
-
-<!-- Monochrome purple contribution heatmap -->
-<p align="center">
-  <a href="https://github.com/Srijit-stack">
-    <img width="100%" src="https://ghchart.rshah.org/6D28D9/Srijit-stack" alt="Srijit-stack GitHub Contribution Graph" />
-  </a>
-</p>
-
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
-
-<!-- 05. CONNECT -->
-<img src="./assets/section-connect.svg" width="100%" alt="05 Connect" />
-
-<br />
-
-<p align="center">
-  <a href="https://github.com/Srijit-stack" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub: Srijit-stack" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/srijit-babu/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" alt="LinkedIn: srijit-babu" />
-  </a>
-  &nbsp;
-  <a href="https://www.instagram.com/srijit__10/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=FFFFFF" alt="Instagram: srijit__10" />
-  </a>
-  &nbsp;
-  <a href="mailto:srijitsrijit14@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Email: srijitsrijit14@gmail.com" />
-  </a>
-  &nbsp;
-  <a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=FFFFFF" alt="Portfolio: portfolio-srijit.vercel.app" />
-  </a>
-</p>
-
-<br />
-
-<!-- FOOTER -->
+&nbsp;
 <a href="https://portfolio-srijit.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/footer-art.svg" width="100%" alt="Keep Creating. Keep Exploring. Keep Building. — Srijit Babu" />
+  <img src="https://img.shields.io/badge/Portfolio-4c1d95?style=for-the-badge&logo=vercel&logoColor=ffffff" alt="Visit Srijit Babu's Portfolio" />
+</a>
+&nbsp;
+<a href="https://github.com/Srijit-stack" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/GitHub-1e1033?style=for-the-badge&logo=github&logoColor=a78bfa" alt="Follow Srijit-stack on GitHub" />
+</a>
+&nbsp;
+<!-- PLACEHOLDER: Replace YOUR_INSTAGRAM_URL with your real Instagram profile URL -->
+<a href="https://www.instagram.com/YOUR_INSTAGRAM_URL/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/Instagram_(Placeholder)-1e1033?style=for-the-badge&logo=instagram&logoColor=a78bfa" alt="Instagram link placeholder — update before publishing" />
+</a>
+&nbsp;
+<!-- PLACEHOLDER: Replace YOUR_EMAIL_ADDRESS with your real Gmail address -->
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+  <img src="https://img.shields.io/badge/Gmail_(Placeholder)-1e1033?style=for-the-badge&logo=gmail&logoColor=60a5fa" alt="Gmail link placeholder — update before publishing" />
 </a>
 
 </div>
